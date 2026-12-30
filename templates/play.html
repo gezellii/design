@@ -7,7 +7,7 @@
     <div class="image-flow">
         {% for image in page.extra.images %}
         <div class="image-desc">
-            <img src="{{ image }}" loading="lazy"/>
+            <img src="{{ image }}" {% if loop.index0 < 6 %}loading="eager"{% else %}loading="lazy"{% endif %} decoding="async" alt=""/>
             <div class="overlay-desc">
                 <div>
                     {% if loop.index0 < page.extra.titles | length %}

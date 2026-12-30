@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Inter, Arial, sans-serif">
+<rect width="800" height="450" fill="#F7F9FC"/>
+<rect x="150" y="70" width="500" height="300" rx="12" fill="#FFFFFF" stroke="#D9E1EC"/>
+<rect x="180" y="100" width="440" height="80" rx="8" fill="#FDF2F2" stroke="#F3B4B4"/>
+<text x="200" y="128" font-size="15" font-weight="600" fill="#B91C1C">Step 3 failed: missing permission</text>
+<text x="200" y="152" font-size="13" fill="#6B7280">Action needed: grant "Edit calendar" access to this workflow.</text>
+<rect x="180" y="200" width="440" height="60" rx="8" fill="#F3F4F6"/>
+<text x="200" y="225" font-size="13" fill="#6B7280">Not this:</text>
+<text x="200" y="245" font-size="14" fill="#9CA3AF" text-decoration="line-through">The AI misunderstood your intent.</text>
+<rect x="450" y="300" width="170" height="36" rx="18" fill="#2B5CAF"/>
+<text x="487" y="323" font-size="14" font-weight="600" fill="#FFFFFF">Fix permission</text>
+<text x="400" y="30" font-size="13" fill="#6B7280" text-anchor="middle">Placeholder mockup: error state</text>
+</svg>

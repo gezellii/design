@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Inter, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+<rect width="800" height="450" fill="#F7F9FC"/>
+<rect x="110" y="170" width="160" height="90" rx="12" fill="#FFFFFF" stroke="#D9E1EC"/>
+<text x="130" y="222" font-size="15" fill="#374151">Trigger</text>
+<path d="M280 215 L380 215" stroke="url(#g)" stroke-width="3" stroke-dasharray="6 6"/>
+<rect x="390" y="150" width="200" height="130" rx="14" fill="#FFFFFF" stroke="#8B5CF6" stroke-opacity="0.5"/>
+<circle cx="440" cy="200" r="8" fill="#8B5CF6"/><circle cx="470" cy="200" r="8" fill="#8B5CF6" fill-opacity="0.6"/><circle cx="500" cy="200" r="8" fill="#8B5CF6" fill-opacity="0.3"/>
+<text x="440" y="250" font-size="13" fill="#7C3AED">Planning next step…</text>
+<path d="M590 215 L660 215" stroke="url(#g)" stroke-width="3" stroke-dasharray="6 6"/>
+<rect x="670" y="170" width="110" height="90" rx="12" fill="#FFFFFF" stroke="#D9E1EC"/>
+<text x="688" y="222" font-size="15" fill="#374151">Done</text>
+<text x="400" y="60" font-size="13" fill="#6B7280" text-anchor="middle">Placeholder mockup: motion sequence (fade, dashed flow, pulse)</text>
+</svg>

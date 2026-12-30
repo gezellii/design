@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Inter, Arial, sans-serif">
+<rect width="800" height="450" fill="#F7F9FC"/>
+<rect x="40" y="70" width="350" height="320" rx="12" fill="#FFFFFF" stroke="#D9E1EC"/>
+<text x="65" y="105" font-size="16" font-weight="600" fill="#1F2937">Setup</text>
+<rect x="65" y="125" width="300" height="45" rx="8" fill="#EEF5FB"/>
+<text x="80" y="153" font-size="14" fill="#2B5CAF">When: Meeting ends</text>
+<rect x="65" y="185" width="300" height="45" rx="8" fill="#F3F4F6"/>
+<text x="80" y="213" font-size="14" fill="#374151">Then: Send summary to attendees</text>
+<rect x="65" y="245" width="300" height="45" rx="8" fill="#F3F4F6"/>
+<text x="80" y="273" font-size="14" fill="#374151">Then: Save notes to Drive</text>
+<rect x="410" y="70" width="350" height="320" rx="12" fill="#FFFFFF" stroke="#D9E1EC"/>
+<text x="435" y="105" font-size="16" font-weight="600" fill="#1F2937">Run log</text>
+<text x="435" y="145" font-size="14" fill="#478651">✓ Meeting ends (10:02)</text>
+<text x="435" y="175" font-size="14" fill="#478651">✓ Send summary to attendees (10:02)</text>
+<text x="435" y="205" font-size="14" fill="#478651">✓ Save notes to Drive (10:03)</text>
+<text x="435" y="245" font-size="13" fill="#6B7280">Matches setup exactly. No extra steps.</text>
+<path d="M395 225 L405 225" stroke="#9CA3AF" stroke-width="2"/>
+<text x="400" y="30" font-size="13" fill="#6B7280" text-anchor="middle">Placeholder mockup: setup screen vs run log</text>
+</svg>
